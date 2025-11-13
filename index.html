@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/496a8d2725.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=New+Rocker&family=Permanent+Marker&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light bg-color">
+        <a class="navbar-brand" href="#Home"><span class="permanent-marker-regular" style="font-weight: bold;"><i style="color: orangered;"  class="fa-solid fa-car"></i>  CAR RENTAL</a>
+        <button class="navbar-toggler burger " type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse mr-3" id="navbarNav">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+                <a class="nav-link" href="#aboutMe">About</a>
+              </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Project</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">Contact</a>
+              </li>
+          </ul>
+        </div>
+      </nav>
+    <section class="bg-container test landing-page">
+        <div class="c-1 test">
+            <div class="">
+              <p style="font-weight: 600; font-size: 30px;"><b>Plan your trip now</b></p>
+              <h1 class="bold-heading"><b>Save <span style="color: orangered;">big</span> <br class="d-block d-md-none"> with our car rental</b></h1>
+              <p class="subtext">Rent the car of your dreams. Unbeatable prices. Unlimited miles, flexible pick-up options and much more.</p>
+              <div class="button-container ">
+               <button style="background-color: orangered; color: whitesmoke;" class="btn landing-page-btn">Book Ride  <i class="fa-solid fa-circle-check ml-1"></i></button>
+               <button style="background-color: rgb(0, 0, 0); color: whitesmoke;" class="btn landing-page-btn">Learn More  <i class="fa-solid fa-angle-right ml-1"></i></button>
+              </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-container ">
+        <div class="c-2 test">
+           <h3 style="font-weight: 700; font-size: 30px; color: black;">Book a car</h3><br>
+            <div class="">
+            <div>
+            <label class="booking-label" for="cartype"><i style="color: orangered;" class="fa-solid fa-car"></i> Select Your Car Type <span style="color: orangered;">*</span></label>
+            <select id="cartype" class="car-selection ml-1">
+                    <option value="" disabled selected hidden>Select your car type</option>
+                    <option value="hatchback">Hatchback</option>
+                    <option value="sedan">Sedan</option>
+                    <option value="suv">SUV</option>
+                    <option value="luxury">Luxury</option>
+                    <option value="convertible">Convertible</option>
+                    <option value="van">Van</option>
+            </select>
+            </div>
+            <div class="form-group">
+              <label class="booking-label" for="pickup">
+                <i class="fa-solid fa-location-dot orangered mr-1"></i>
+                Pick-up <span style="color: orangered;">*</span>
+              </label><br>
+              <input type="text" id="pickup" placeholder="Enter pick-up location" class="booking-input ml-1">
+            </div>
+              <div class="form-group">
+                <label class="booking-label" for="dropoff">
+                  <i class="fa-solid fa-location-dot orangered mr-1" ></i>
+                  Drop-off <span style="color: orangered;">*</span>
+                </label><br>
+                <input type="text" id="dropoff" placeholder="Enter drop-off location" class="booking-input ml-1">
+              </div>
+              <div>
+                 <label class="booking-label " for="pickdate"> <i class="fa-solid fa-calendar-days orangered mr-1"></i> Pick-up <span style="color: orangered;">*</span></label>
+                 <br>
+                 <input type="date" id="pickdate" class="booking-input ml-1">
+             </div>
+              
+             <div>
+                 <label class="booking-label" for="dropdate"> <i  class="fa-solid fa-calendar-days orangered mr-1"></i> Drop-of <span style="color: orangered;">*</span></label>
+                 <br>
+                 <input type="date" id="dropdate" class="booking-input ml-1">
+             </div>
+            <div class="search-container"><button style="background-color: orangered; color: whitesmoke;" class="btn search-btn">Search</button></div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-container">
+        <div class="c-3  test">
+             <p style="font-weight: 600; font-size: 25px;" class=""><b>Plan your trip now</b></p>
+             <h1 class="working-heading">Quick & easy car rental</h1>
+          <div class="how-it-works">
+          <div class="step">
+            <i class="fa-solid fa-car-side icon"></i>
+            <h3>Select Car</h3>
+            <p>We offer a big range of vehicles for all your driving needs. We have the perfect car to meet your needs.</p>
+          </div>
+
+          <div class="step">
+            <i class="fa-solid fa-headset icon"></i>
+            <h3>Contact Operator</h3>
+            <p>Our knowledgeable and friendly operators are always ready to help with any questions or concerns.</p>
+          </div>
+
+          <div class="step">
+            <i class="fa-solid fa-car icon"></i>
+            <h3>Let's Drive</h3>
+            <p>Whether you're hitting the open road, we’ve got you covered with our wide range of cars.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vehicle-model">
+        <div class="c-4 test">
+             <p style="font-weight: 600; font-size: 25px;"><b>Vehicle Models</b></p>
+             <h1 class="working-heading">Our rental fleet</h1>
+             <p>Choose from a variety of our amazing vehicles to rent for your next adveture or business trip.</p>
+          <div class="vehicle-selection-container ">
+              <div class="vehicle-card selected-vehicle" id="vehicle1" onclick="vehicleSelect('vehicle1');changeCar('Audi A1 S-Line.png');">
+                Audi A1 S-Line
+              </div>
+
+              <div class="vehicle-card" id="vehicle2" onclick="vehicleSelect('vehicle2');changeCar('volkswagen golf mk6.png');">
+                VW Golf 
+              </div>
+          
+              <div class="vehicle-card" id="vehicle3" onclick="vehicleSelect('vehicle3');changeCar('toyota.png');">
+                Toyota camry
+              </div>
+
+              <div class="vehicle-card" id="vehicle4" onclick="vehicleSelect('vehicle4');changeCar('BMW.png');">
+                BMW 320 ModernLine
+              </div>
+
+              <div class="vehicle-card" id="vehicle5" onclick="vehicleSelect('vehicle5');changeCar('mercedes.png');">
+                Mercedes-Benz GLK
+              </div>
+
+              <div class="vehicle-card" id="vehicle6" onclick="vehicleSelect('vehicle6');changeCar('passsat CC.png');">
+                VW passat CC
+              </div>
+          </div>
+          <div class="vehicle-img-container mt-4">
+            <img id="carImage"  class="vehicle-img" src="images/Audi A1 S-Line.png"/>
+          </div>
+
+        <div class="rent-card ">
+          <div class="price-header">
+            <span class="price">$35</span> <span class="per">/ rent per day</span>
+          </div>
+         <div class="table">
+            <div class="tr">
+              <p class="left">Model</p>
+              <span class="divider"></span>
+              <p class="right">320</p>
+            </div>
+            <div class="tr">
+              <p class="left">Mark</p>
+              <span class="divider"></span>
+              <p class="right">BMW</p>
+            </div>
+            <div class="tr">
+              <p class="left">Year</p>
+              <span class="divider"></span>
+              <p class="right">2012</p>
+            </div>
+            <div class="tr">
+              <p class="left">Door</p>
+              <span class="divider"></span>
+              <p class="right">4/5</p>
+            </div>
+            <div class="tr">
+              <p class="left">AC</p>
+              <span class="divider"></span>
+              <p class="right">Yes</p>
+            </div>
+            <div class="tr">
+              <p class="left">Transmission</p>
+              <span class="divider"></span>
+              <p class="right">Manual</p>
+            </div>
+            <div class="tr">
+              <p class="left">Fuel</p>
+              <span class="divider"></span>
+              <p class="right">Diesel</p>
+            </div>
+          </div>
+            <button class="reserve-btn btn mt-4">RESERVE NOW</button>
+        </div>
+      </div>
+    </section><br>
+    <section class="support-container">
+        <h1>Save big with our cheap car rental!</h1>
+        <p>Top Airports. Local Suppliers.<br><span style="color: orangered;">24/7</span> Support.</p>
+    </section>
+    <img class="cars" src="images/cars.png"/>
+    <section class="benefit-container ">
+      <div class="test">
+          <h3>Why Choose Us</h3>
+          <h1>Best valued deals you will ever find</h1>
+          <p>Discover the best deals you'll ever find with our unbeatable offers. We're dedicated to providing you with the best value for your money. so you can enjoy 
+            top-quality services and products without breaking the bak. Our deals are designed to give you the ultimate renting experience.
+            so don't miss out on your chance to save big.
+          </p>
+          <button class="details-btn btn">Find Details  <i class="fa-solid fa-angle-right ml-1"></i></button>
+      </div>
+        <div class="features-container test mt-5">
+          <div class="feature-item mb-4">
+              <div class="icon drive-icon">
+                  <i class="fa-solid fa-route"></i>
+              </div>
+              <div class="text-content">
+                  <h3>Cross Country Drive</h3>
+                  <p>Take your driving experience to the next level with our top-notch vehicles for your cross-country adventures.</p>
+              </div>
+          </div>
+
+          <div class="feature-item mb-4">
+              <div class="icon pricing-icon">
+                  <i class="fa-solid fa-sack-dollar"></i>
+              </div>
+              <div class="text-content">
+                  <h3>All Inclusive Pricing</h3>
+                  <p>Get everything you need in one convenient, transparent price with our all-inclusive pricing policy.</p>
+              </div>
+          </div>
+
+          <div class="feature-item mb-4">
+              <div class="icon trust-icon">
+                  <i class="fa-solid fa-handshake"></i>
+              </div>
+              <div class="text-content">
+                  <h3>No Hidden Charges</h3>
+                  <p>Enjoy peace of mind with our no hidden charges policy. We believe in transparent and honest pricing.</p>
+              </div>
+          </div>
+      </div>
+    </section>
+    <section class="testimonials-container">
+        <div class="test">
+          <div>
+            <h4>Reviewed by People</h4>
+            <h1>Client's Testimonials</h1>
+            <p>Discover the positive impact we've made on our clients by reading through their testimonials.
+              Our clients have experienced our service and results, and they're eager to share their positive experiences with you.
+            </p>
+          </div>
+        </div>
+        <div class="clients-testimonial test">
+              <div class="testimonial-card">
+                  <p class="quote-text">
+                      "We rented a car from this website and had an amazing experience! The booking was easy and the rental rates were very affordable."
+                  </p>
+                  <div class="reviewer-info">
+                      <div class="profile-group">
+                          <div class="profile-icon">
+                              <i class="fa-solid fa-user"></i>
+                          </div>
+                          <div class="details">
+                              <div class="name">Harry</div>
+                          </div>
+                      </div>
+                      <div class="quote-icon">
+                          <i class="fa-solid fa-quote-right icon"></i>
+                      </div>
+                  </div>
+              </div>
+              <div class="testimonial-card">
+                  <p class="quote-text">
+                      "The car was in great condition and made our trip even better. Highly recommend for this car rental website!"
+                  </p>
+                  <div class="reviewer-info">
+                      <div class="profile-group">
+                          <div class="profile-icon">
+                              <i class="fa-solid fa-user"></i>
+                          </div>
+                          <div class="details">
+                              <div class="name">Ron</div>
+                          </div>
+                      </div>
+                      <div class="quote-icon">
+                          <i class="fa-solid fa-quote-right icon"></i>
+                      </div>
+                  </div>
+              </div>
+      </div>
+     </section>
+     <section class="faq-container ">
+      <div class="test">
+          <h4>FAQ</h4>
+          <h1>Frequently Asked Questions</h1>
+          <p>Frequently Asked Questions About the Car Rental Booking Process on Our Website : Answers to Common Concerns and inquiries.</p>
+      </div>
+      <div class="faq-selection-container mt-5">
+              <div class="faq-card  selected-faq" id="faq1" onclick="faqSelect('faq1');changeFaq('faqAns1');">
+                1. What is special about comparing rental car deals? <i class="fa-solid fa-angle-down ml-1"></i>
+              </div>
+              <p id="faqAns1" class=" faq-ans selected-faq-ans">
+                  Comparing rental car deals is important as it helps find the best deal that fits your budget and requirements, ensuring you get the most value for your money. By comparing various options, you can find deals that offer lower prices, additional services, or better car models.
+                   You can find car rental deals by researching online and comparing prices from different rental companies.
+              </p>
+              <div class="faq-card " id="faq2" onclick="faqSelect('faq2');changeFaq('faqAns2');">
+                2. How do I find the car rental deals? <i class="fa-solid fa-angle-down ml-1"></i>
+              </div>
+              <p id="faqAns2"  class=" faq-ans">You can find car rental deals by researching online and comparing prices from different rental companies. Websites such as Expedia, Kayak, and 
+                Travelocity allow you to compare prices and view available rental options.
+                 It is also recommended to sign up for email newsletters and follow rental car companies on social media to be informed of any special deals or promotions.
+              </p>
+              <div class="faq-card " id="faq3" onclick="faqSelect('faq3');changeFaq('faqAns3');">
+                3. How do I find such low rental car prices? <i class="fa-solid fa-angle-down ml-1"></i>
+              </div>
+              <p id="faqAns3"  class=" faq-ans">
+              Book in advance: Booking your rental car ahead of time can often result in lower prices. 
+              Compare prices from multiple companies: Use websites like Kayak, Expedia, or Travelocity to compare prices from multiple rental car companies. Look for discount codes and coupons: Search for discount codes and coupons that you can use to lower the rental price.
+              Renting from an off-airport location can sometimes result in lower prices.
+              </p>
+          </div>
+    </section>
+    <section class="download-container">
+            <div class="app-download-section">
+        <h1 class="main-heading">Download our app to get <br> most out of it</h1>
+        <p class="description-text">
+            Thrown shy denote ten ladies though ask saw. Or by to he going think 
+            order event music. Incommode so intention defective at convinced. Led 
+            income months itself and houses you.
+        </p>
+        <div class="app-buttons">
+            <a href="#" class="app-store-button google-play">
+                <img src="google-play-badge.png" alt="Get it on Google Play">
+            </a>
+            <a href="#" class="app-store-button app-store">
+                <img src="app-store-badge.png" alt="Download on the App Store">
+            </a>
+        </div>
+      </div>
+    </section>
+  <button id="backToTop" title="Go to Top"><i class="fa-solid fa-angle-up"></i></button>
+  <script>
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 600) {
+        backToTop.style.display = "block";
+      } else {
+        backToTop.style.display = "none";
+      }
+    });
+
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+<script src="main.js"></script>
+</body>
+</html>

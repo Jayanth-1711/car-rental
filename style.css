@@ -1,0 +1,463 @@
+*{
+    margin: 0px ;
+    box-sizing: border-box;
+    font-family: poppins;
+    scrollbar-color: #ff4d30;
+}
+body{
+    background-color: lightgray;
+}
+.bg-container{
+    height: 94vh;
+    padding: 40px;
+    text-align: center;
+
+}
+.vehicle-model{
+  padding: 40px;
+  text-align: center;
+}
+.orangered{
+    color: orangered;
+     filter: drop-shadow(0 2px 4px rgba(255, 69, 0, 0.3));
+}
+.landing-page{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.test{
+    border-color: black;
+    border-style: solid;
+}
+.c-1{
+    height:auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.c-2{
+    text-align: start;
+    padding: 10px;
+    height: auto;
+    gap: 20px;
+    line-height: 2rem;
+}
+.c-3{
+    height: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.c-4{
+   height: auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+select{
+    width: 80%;
+    margin: 0px;
+}
+.subtext{
+  font-size: 19px;                     
+  text-align: center;          
+  max-width: 350px;            
+  margin: 0 auto 1.5rem; 
+  color: #666;
+}
+.bold-heading{
+    color: black;
+    font-weight: 600;
+    font-size: 50px;  
+}
+.landing-page-btn{
+    height: 50px;
+    border-radius: 4px;
+}
+.button-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+    height: auto;
+}
+.booking-label{
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+}
+.car-selection{
+    background: transparent;
+    border-radius: 8px;
+    border-style: none;
+    color: grey;
+    outline: none;
+    padding: 8px 12px;   /* adds space inside */
+    font-family: "Poppins";
+    font-size: 16px;
+    width: 90%;
+    box-sizing: border-box;
+}
+.booking-input{
+    background: transparent;
+    border-radius: 8px;
+    border-style: none;
+    color:#666;
+    outline: none;
+    padding: 8px 12px;   /* adds space inside */
+    font-family: "Poppins";
+    font-size: 16px;
+    width: 90%;
+    box-sizing: border-box;
+}
+.search-btn{
+    height: 50px;
+    width: 90%;
+    border-radius: 4px;
+    background-color: orangered;
+    color: whitesmoke;
+    filter: drop-shadow(0 2px 4px rgba(255, 69, 0, 0.3));
+    
+}
+.search-container{
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+}
+
+#backToTop {
+  position: fixed;
+  bottom:10%;
+  right: 10%;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 4px;
+  background-color: orangered;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  display: none;
+  filter: drop-shadow(0 2px 4px rgba(255, 69, 0, 0.3));
+  transition: all 0.3s ease;
+  z-index: 999; /* keeps it on top */
+}
+
+#backToTop:hover {
+  transform: scale(1.1);
+}
+
+
+.how-it-works {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+  gap: 1rem;
+}
+.working-heading{
+    color: black;
+    font-weight: 600;
+    font-size: 30px;
+}
+.step {
+  max-width: 320px;
+}
+
+.icon {
+  font-size: 40px;
+  color: orangered;
+  margin-bottom: 10px;
+  filter: drop-shadow(0 2px 4px rgba(255, 69, 0, 0.3));
+}
+
+.step h3 {
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.step p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Larger screens */
+@media (min-width: 768px) {
+  .how-it-works {
+    flex-direction: row;
+    justify-content: center;
+    gap: 4rem;
+    text-align: center;
+  }
+}
+.vehicle-selection-container{
+  padding: 8px;
+}
+.vehicle-card{
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content:center;
+  align-items: start;
+  padding: 16px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 4px;
+  color: black;
+}
+.vehicle-card:hover{
+  color: whitesmoke;
+  background-color: rgba(255, 68, 0, 0.705);
+}
+.selected-vehicle{
+  color: whitesmoke;
+  background-color: orangered !important;
+  filter: drop-shadow(0 2px 4px rgba(255, 69, 0, 0.3));
+}
+.vehicle-img{
+  background-size: cover;
+  width: 90%;
+}
+.vehicle-img-container {
+  height: 220px;
+  display: flex;
+  justify-content: center;
+}
+.rent-card {
+  border-radius: 6px;
+  width: 100%;
+  padding: 10px;
+}
+.reserve-btn{
+  height: 50px;
+  width: 100%;
+  font-weight: 600;
+  border-radius: 4px;
+  background-color: orangered;
+  color: whitesmoke;
+  filter: drop-shadow(0 2px 4px rgba(255, 69, 0, 0.3));
+}
+.price-header {
+  background-color: orangered;
+  color: whitesmoke;
+  font-weight: 500;
+  padding: 10px;
+  font-size: 20px;
+}
+
+.tr1{
+  display: flex;
+  justify-content: space-around;
+  border-style: solid;
+}
+p{
+  margin: 0px;
+}
+.table {
+  display: flex;
+  flex-direction: column;
+  border-top: none;
+  border: 2px solid #cecbcb;
+  font-family: 'Poppins', sans-serif;
+  margin: 0px;
+}
+
+.tr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-style: none;
+  padding: 6px 10px;
+}
+
+
+.left {
+  flex: 1;
+  text-align: center;
+  color: #000;
+  font-weight: 500;
+}
+
+.right {
+  flex: 1;
+  text-align: center;
+  color: #000;
+  
+}
+
+.divider {
+  width: 2px;
+  height: 16px;
+  background-color: #999;
+  margin: 0 10px;
+}
+
+.support-container{
+  background-color: black;
+  color: whitesmoke;
+  text-align: center;
+  padding: 40px;
+}
+.support-container h1{
+  font-weight: 600;
+
+}
+.cars{
+  padding: 16px;
+  width: 100%;
+}
+.benefit-container{
+  padding: 40px;
+  text-align: center;
+}
+.benefit-container h3{
+  font-weight: 600;
+  color: black;
+}
+.benefit-container h1{
+  font-weight: 700;
+  color: black;
+}
+
+.details-btn{
+  margin: 24px;
+  height: 50px;
+  width: 40%;
+  border-radius: 4px;
+  background-color: orangered;
+  color: whitesmoke;
+  filter: drop-shadow(0 2px 4px rgba(255, 69, 0, 0.3));
+}
+
+.clients-testimonial{
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 10px;
+}
+.testimonials-container{
+  padding: 40px;
+  text-align: center;
+}
+.testimonials-container h4{
+  color: black;
+  font-weight: 600;
+}
+.testimonials-container h1{
+  font-weight: 700;
+  color: black;
+}
+.quote-text{
+  color: black;
+  font-weight: 600;
+}
+.testimonial-card{
+  display: flex;
+  flex-direction: column;
+}
+.profile-icon{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: solid;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+}
+.quote-icon{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.profile-group{
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+}
+.reviewer-info{
+  display: flex;
+  justify-content: space-between;
+}
+.quote-icon i{
+  font-size: 25px !important;
+}
+.details{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-weight: 900;
+  color: black;
+}
+
+.faq-container {
+  padding: 40px;
+  text-align: center;
+}
+.faq-container h4{
+  font-weight: 600;
+  color: black;
+}
+.faq-container h1{
+  font-weight: 700;
+  color: black;
+  font-size: 20px;
+}
+.faq-card {
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  text-align: start;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  font-size: 15px;
+  font-weight: bold;
+  color: black;
+  border-radius: 4px;
+
+}
+.faq-card:hover{
+  color: whitesmoke;
+  background-color: rgba(255, 68, 0, 0.705);
+}
+.selected-faq{
+  color: whitesmoke;
+  background-color: orangered !important;
+  filter: drop-shadow(0 2px 4px rgba(255, 69, 0, 0.3));
+}
+.faq-selection-container{
+  font-size: 12px;
+  text-align: left;
+}
+.faq-selection-container p {
+  padding: 8px;
+  margin: 3px;
+}
+.faq-ans{
+  display: none;
+}
+.selected-faq-ans{
+  display: block;
+  transition: transform 0.3s ease;
+}
+.download-container{
+  padding: 40px;
+  text-align: left;
+}
+.download-container h1{
+  font-weight: 600;
+  color: black;
+}
+.download-container p {
+  font-size: 15px;
+}
